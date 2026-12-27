@@ -1,5 +1,5 @@
 positions-history-update 1
-version 1.2.1
-dll PositionsHistory_v1.2.1.dll
-size 901632
-sha256 0c4a8b6789da463904557954b0efa0a8ee94dd763d626e2ed1371897ecb0f9e4
+version 1.2.5
+dll PositionsHistory_v1.2.5.dll
+size 621056
+sha256 3fdac8df219a11524896bd1c9579f0ff58011011c68ed9ba99e8b5271e9e7b6d
